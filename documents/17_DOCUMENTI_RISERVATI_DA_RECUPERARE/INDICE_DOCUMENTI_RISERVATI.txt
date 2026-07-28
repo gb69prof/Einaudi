@@ -1,0 +1,38 @@
+DOCUMENTI RISERVATI DA RECUPERARE MANUALMENTE
+Analisi pubblica: 28/07/2026
+
+Non sono stati tentati accessi a registro elettronico, Teams o altre aree protette.
+Le voci seguenti descrivono soltanto cosa recuperare con credenziali personali legittime.
+
+1. Istruzioni analitiche per gli scrutini finali a.s. 2025/26
+   Pagina pubblica: https://www.einaudifoggia.edu.it/circolare/scrutini-finali-a-s-2025-2026-comunicazioni-organizzative-e-calendario-scrutini/
+   Area indicata: Registro elettronico docenti
+   Utilità: Completa la Circolare 124 con la sequenza operativa, i modelli e gli adempimenti annuali.
+   Recupero manuale: Accedere con le proprie credenziali, aprire la comunicazione richiamata dalla Circolare 124 e salvare l’allegato nella cartella 04_SCRUTINI_CREDITI_E_RECUPERO.
+
+2. Verbale generato da AXIOS e tabellone dello scrutinio
+   Pagina pubblica: https://www.einaudifoggia.edu.it/circolare/54540/
+   Area indicata: AXIOS / registro elettronico
+   Utilità: Sono i documenti conformi da completare, firmare, convertire e archiviare.
+   Recupero manuale: Recuperare durante lo scrutinio secondo i permessi assegnati; non inserire copie con dati di classe nello ZIP pubblico.
+
+3. PDP e schede BES correnti
+   Pagina pubblica: https://www.einaudifoggia.edu.it/circolare/54540/
+   Area indicata: Registro elettronico o repository d’istituto
+   Utilità: La Circolare 68 richiama la documentazione BES/PDP tra i materiali da verificare.
+   Recupero manuale: Chiedere al referente inclusione o consultare l’area riservata indicata dall’istituto; usare soltanto il modello dell’anno corrente.
+
+4. Repository dei verbali del Consiglio di classe
+   Pagina pubblica: https://www.einaudifoggia.edu.it/circolare/convocazione-consigli-di-classe-maggio-2026/
+   Area indicata: Team del Consiglio di classe
+   Utilità: Le circolari richiedono il deposito dei verbali nel Team e/o nel registro elettronico.
+   Recupero manuale: Accedere al Team assegnato alla classe e seguire la struttura di cartelle stabilita; non duplicare file su dispositivi personali.
+
+5. Allegati riservati al Documento del 15 maggio
+   Pagina pubblica: https://www.einaudifoggia.edu.it/circolare/convocazione-consigli-di-classe-maggio-2026/
+   Area indicata: Registro elettronico / segreteria didattica / repository riservato
+   Utilità: Contengono elementi destinati alla commissione che non devono comparire nel documento pubblico.
+   Recupero manuale: Usare il modello e il canale indicati dalla circolare annuale; mantenere separati documento pubblico e allegati riservati.
+
+CAUTELA
+Non collocare in questo archivio condivisibile documenti compilati con nomi, voti, assenze, dati sanitari o altre informazioni personali.
