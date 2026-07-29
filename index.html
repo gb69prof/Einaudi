@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#102f37" />
+    <meta name="description" content="Archivio operativo dei documenti dell’I.I.S.S. Luigi Einaudi di Foggia per docenti e coordinatori di classe." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon-180.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Einaudi Doc — Archivio operativo</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#archivio">Vai all’archivio</a>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Einaudi Doc, pagina iniziale">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M9 12.5 25 6l14 6.5v22L23 42 9 34.5z" />
+            <path d="m9 12.5 14 7 16-7M23 19.5V42" />
+            <path d="m15 27 5 2.5M15 32l5 2.5m9-10 5-2.5m-5 8 5-2.5" />
+          </svg>
+        </span>
+        <span><strong>Einaudi Doc</strong><small>Archivio operativo</small></span>
+      </a>
+      <nav aria-label="Navigazione principale">
+        <a href="#percorsi">Percorsi</a>
+        <a href="#archivio">Archivio</a>
+        <button class="nav-button" id="favorites-nav" type="button">
+          Preferiti <span id="favorite-count" aria-label="numero preferiti">0</span>
+        </button>
+      </nav>
+      <div class="header-actions">
+        <span class="network-status" id="network-status" aria-live="polite">Online</span>
+        <button class="install-button" id="install-button" type="button" hidden>Installa</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-decoration" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">I.I.S.S. “Luigi Einaudi” · Foggia</p>
+          <h1 id="hero-title">I documenti giusti,<br /><em>quando servono.</em></h1>
+          <p class="hero-intro">
+            Un archivio ragionato per orientarsi tra procedure, regolamenti,
+            modelli e scadenze senza perdersi nel sito della scuola.
+          </p>
+
+          <form class="hero-search" id="search-form" role="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m16 16 4 4"></path>
+            </svg>
+            <label class="sr-only" for="search-input">Cerca nell’archivio</label>
+            <input
+              id="search-input"
+              type="search"
+              autocomplete="off"
+              placeholder="Cerca una parola, una procedura, un argomento…"
+            />
+            <button type="submit">Cerca</button>
+          </form>
+
+          <div class="role-switch" aria-label="Scegli il tuo percorso">
+            <button type="button" data-role="docente" class="active">
+              <span aria-hidden="true">✦</span>
+              <span><strong>Sono docente</strong><small>Didattica, regole e modelli</small></span>
+            </button>
+            <button type="button" data-role="coordinatore">
+              <span aria-hidden="true">◎</span>
+              <span><strong>Sono coordinatore</strong><small>Consigli, famiglie e scrutini</small></span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Panoramica archivio">
+          <p class="panel-kicker">Archivio verificato</p>
+          <div class="big-stat"><strong id="total-stat">48</strong><span>documenti ufficiali</span></div>
+          <div class="stat-grid">
+            <div><strong id="indexed-stat">—</strong><span>testi ricercabili</span></div>
+            <div><strong id="current-stat">—</strong><span>documenti vigenti</span></div>
+          </div>
+          <div class="panel-note">
+            <span aria-hidden="true">i</span>
+            <p>Ogni scheda distingue i documenti vigenti da quelli la cui validità deve essere verificata.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="quick-paths" id="percorsi" aria-labelledby="paths-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Accesso rapido</p>
+            <h2 id="paths-title">Parti dal compito, non dalla cartella</h2>
+          </div>
+          <p>Seleziona un’area: l’archivio mostrerà soltanto ciò che può davvero servirti.</p>
+        </div>
+        <div class="path-grid" id="path-grid"></div>
+      </section>
+
+      <section class="archive-section" id="archivio" aria-labelledby="archive-title">
+        <div class="archive-heading">
+          <div>
+            <p class="eyebrow">Biblioteca documentale</p>
+            <h2 id="archive-title">Esplora l’archivio</h2>
+          </div>
+          <button class="clear-button" id="clear-filters" type="button">Azzera filtri</button>
+        </div>
+
+        <div class="filter-bar" aria-label="Filtri dell’archivio">
+          <label>
+            <span>Argomento</span>
+            <select id="topic-filter">
+              <option value="">Tutti gli argomenti</option>
+            </select>
+          </label>
+          <label>
+            <span>Validità</span>
+            <select id="status-filter">
+              <option value="">Qualsiasi stato</option>
+              <option value="vigente">Vigente</option>
+              <option value="verificare">Da verificare</option>
+            </select>
+          </label>
+          <label>
+            <span>Priorità</span>
+            <select id="priority-filter">
+              <option value="">Qualsiasi priorità</option>
+              <option value="Essenziale">Essenziale</option>
+              <option value="Alta">Alta</option>
+              <option value="Media">Media</option>
+              <option value="Occasionale">Occasionale</option>
+            </select>
+          </label>
+          <label class="favorites-filter">
+            <input type="checkbox" id="favorites-filter" />
+            <span>Solo preferiti</span>
+          </label>
+        </div>
+
+        <div class="result-meta" aria-live="polite">
+          <p><strong id="result-count">0</strong> documenti trovati</p>
+          <p id="active-context">Percorso docente</p>
+        </div>
+
+        <div class="document-grid" id="document-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>Nessun documento corrisponde ai filtri</h3>
+          <p>Riduci i criteri oppure prova una parola più generale.</p>
+        </div>
+      </section>
+
+      <section class="guides-section" aria-labelledby="guides-title">
+        <div>
+          <p class="eyebrow">Strumenti di orientamento</p>
+          <h2 id="guides-title">Non soltanto file: una guida per usarli</h2>
+          <p>
+            Il manuale operativo traduce i documenti in compiti, controlli e
+            scadenze. Il catalogo conserva la tracciabilità delle fonti.
+          </p>
+        </div>
+        <div class="guide-cards">
+          <a href="guides/MANUALE_OPERATIVO_COORDINATORE.pdf" target="_blank">
+            <span>01</span><strong>Manuale del coordinatore</strong><small>35 pagine · PDF</small>
+          </a>
+          <a href="guides/CATALOGO_DOCUMENTI.pdf" target="_blank">
+            <span>02</span><strong>Catalogo analitico</strong><small>63 pagine · PDF</small>
+          </a>
+          <a href="guides/REPORT_ANALISI_SITO.pdf" target="_blank">
+            <span>03</span><strong>Report di ricognizione</strong><small>8 pagine · PDF</small>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="document-dialog" id="document-dialog">
+      <div class="dialog-shell">
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Chiudi">×</button>
+        <div id="dialog-content"></div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer>
+      <div class="brand footer-brand">
+        <span class="brand-mark" aria-hidden="true">ED</span>
+        <span><strong>Einaudi Doc</strong><small>Archivio operativo non ufficiale</small></span>
+      </div>
+      <p>
+        Fonti: documenti pubblicati dall’I.I.S.S. “Luigi Einaudi” di Foggia.
+        Verificare sempre circolari e versioni più recenti prima dell’uso.
+      </p>
+      <p class="footer-credit">Progetto didattico di gbprof · 2026</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
